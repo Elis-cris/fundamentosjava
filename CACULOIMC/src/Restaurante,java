@@ -1,0 +1,44 @@
+public class Restaurante.java {
+    public static void main(String[] args) throws Exception {
+
+   double total; 
+   int numeroPesoas;
+   int taxasServico;
+   double valorFinal;
+   double valorUnitario;
+
+   Scanner teclado = new Scanner (System.in);
+
+   System.out.println("quantas são pagante!");
+   total = teclado.nextDouble();
+
+
+   System.out.println("quantasn de pessoas tem?");
+   numeroPesoas = teclado.nextInt();
+
+   
+
+   System.out.println("Qual é porcentagem da taixa de servico ")
+   taxasServico = teclado.nextInt();
+
+    valorFinal = (total + 100 * ( / 100));
+
+    valorUnitario = valorFinal / numeroPesoas;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+    }
